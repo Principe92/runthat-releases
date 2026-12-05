@@ -1,0 +1,11 @@
+name: Suggest an idea
+description: Something runthat could do, or do better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like runthat to do?
+      description: And what you're trying to get done with it.
+    validations:
+      required: true

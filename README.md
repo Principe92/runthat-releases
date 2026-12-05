@@ -29,6 +29,8 @@ claude mcp add runthat -- runthat mcp --folder .
 
 Setup for Claude Desktop, VS Code, Cursor, Codex, Gemini CLI and other agents, and the runthat skill (`SKILL.md`): [runthat.dev/docs/agents](https://runthat.dev/docs/agents).
 
+Found a problem? [Open an issue](https://github.com/Principe92/runthat-releases/issues/new/choose). `runthat report` (or **Report a problem** in the app) fills in your runthat version, OS and .NET SDKs; nothing is sent until you submit the issue yourself.
+
 Questions: hello@runthat.dev. Security reports: security@runthat.dev.
 
 runthat™

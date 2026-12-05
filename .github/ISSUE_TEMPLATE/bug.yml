@@ -1,0 +1,55 @@
+name: Report a problem
+description: Something in runthat doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying runthat. Run `runthat report` (or **Report a problem** in the app) to fill in the environment for you.
+        Please leave out passwords, connection strings and anything else private: this page is public.
+        Security problems go to security@runthat.dev instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Error messages help a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: |
+        1. Open a folder with ...
+        2. Run ...
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Desktop app
+        - CLI (runthat command)
+        - AI agents (MCP server or skill)
+        - Installer or updates
+        - Website
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: runthat version
+      placeholder: "0.1.19"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: From `runthat report`, or your OS and .NET SDK versions.
+      render: text
+  - type: textarea
+    id: script
+    attributes:
+      label: A script that shows it (optional)
+      description: The smallest script that shows the problem. No connection strings or secrets.
+      render: csharp
