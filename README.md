@@ -21,6 +21,14 @@ sha256sum -c SHA256SUMS.txt --ignore-missing        # Linux
 Get-FileHash .\runthat-setup-0.1.0.exe -Algorithm SHA256   # Windows PowerShell
 ```
 
+Use runthat from an AI agent. runthat has a built-in MCP server; in Claude Code:
+
+```
+claude mcp add runthat -- runthat mcp --folder .
+```
+
+Setup for Claude Desktop, VS Code, Cursor, Codex, Gemini CLI and other agents, and the runthat skill (`SKILL.md`): [runthat.dev/docs/agents](https://runthat.dev/docs/agents).
+
 Questions: hello@runthat.dev. Security reports: security@runthat.dev.
 
 runthat™
